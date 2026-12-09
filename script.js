@@ -1,4 +1,4 @@
-const downloadUrl = "#"; // ضع هنا رابط ملف APK أو صفحة GitHub Releases.
+const downloadUrl = "https://github.com/shefo25597/stockflowpos-website/releases/download/v1.0.0/Stock-Flow-POS-v1.0.0.apk"; // ضع هنا رابط ملف APK أو صفحة GitHub Releases.
 const whatsappNumber = "201154545262"; // عدّل الرقم بصيغة دولية بدون علامة + إذا لزم الأمر.
 
 const downloadLink = document.getElementById("downloadLink");
