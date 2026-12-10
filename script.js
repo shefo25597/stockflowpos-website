@@ -3,6 +3,14 @@
 const downloadUrl =
   "https://github.com/shefo25597/stockflowpos-website/releases/download/v1.0.0/Stock-Flow-POS-v1.0.0.apk";
 
+// ربط زر تحميل التطبيق.
+const downloadButton = document.getElementById("downloadButton");
+
+if (downloadButton) {
+  downloadButton.addEventListener("click", () => {
+    window.location.href = downloadUrl;
+  });
+}
 
 // روابط التواصل.
 const facebookUrl = "https://www.facebook.com/StockFlowPOS";
