@@ -1,7 +1,7 @@
 
 // رابط تحميل تطبيق StockFlow POS.
 const downloadUrl =
-  "https://github.com/shefo25597/stockflowpos-website/releases/download/v1.0.0/Stock-Flow-POS-v1.0.0.apk";
+  "https://github.com/shefo25597/stockflowpos-website/releases/download/v1.0.0/StockFlow-POS-v1.0.1.apk";
 
 // ربط زر تحميل التطبيق.
 const downloadLink = document.getElementById("downloadLink");
